@@ -43,3 +43,9 @@ mv solar-source-function-1.5/ extract_solar
 6. Local version update
 
 This procedure is identical to the one for [LBLRTM](https://github.com/AER-RC/LBLRTM/wiki/LBLRTM-New-Release-Procedure).
+
+```
+% pwd
+/nas/project/rc/rc1/extract_solar_local_version
+% git pull
+```
